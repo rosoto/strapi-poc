@@ -1,0 +1,45 @@
+{
+  "kind": "collectionType",
+  "collectionName": "calugas_homes",
+  "info": {
+    "singularName": "calugas-home",
+    "pluralName": "calugas-homes",
+    "displayName": "calugasHome"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "imagenCaluga": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "titulo": {
+      "type": "string"
+    },
+    "bajadaTitulo": {
+      "type": "blocks"
+    },
+    "textoBoton": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    },
+    "orden": {
+      "type": "integer",
+      "default": 0
+    },
+    "habilitado": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}
